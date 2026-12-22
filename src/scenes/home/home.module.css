@@ -1,0 +1,144 @@
+.workspace {
+  display: grid;
+  width: min(100%, 1240px);
+  grid-template-columns: 264px minmax(0, 1fr);
+  align-items: start;
+  gap: 40px;
+  margin: 0 auto 3rem;
+  padding: 1rem 2rem;
+}
+
+.sidebar {
+  position: sticky;
+  top: 2rem;
+}
+
+.navigation {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.navigation a {
+  display: flex;
+  min-height: 44px;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem;
+  border-radius: var(--radius-small);
+  font-size: 1rem;
+  text-decoration: none;
+}
+
+.navigation a:hover {
+  background: var(--color-surface);
+  text-decoration: underline;
+}
+
+.navigation .navigationTitle {
+  padding-inline-start: 0;
+  font-weight: 700;
+}
+
+.navigation a span {
+  display: inline-grid;
+  width: 1.5rem;
+  flex-shrink: 0;
+  place-items: center;
+  font-weight: 700;
+}
+
+.mathLink span {
+  color: var(--color-math);
+}
+
+.communicationLink span {
+  color: var(--color-communication);
+}
+
+.learningNote {
+  margin: 3rem 0.75rem 0;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--color-border);
+}
+
+.learningNote h2 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.learningNote p {
+  margin: 0.75rem 0 0;
+  color: var(--color-muted);
+  font-size: 0.875rem;
+}
+
+.content {
+  min-width: 0;
+  padding: 2.5rem;
+  border: 1px solid var(--color-border);
+  border-radius: 1.5rem;
+  background: var(--color-surface);
+}
+
+.introduction {
+  max-width: var(--reading-width);
+  padding-bottom: 2rem;
+  scroll-margin-top: 2rem;
+}
+
+.introduction h1 {
+  max-width: 19ch;
+  margin: 0;
+  font-size: clamp(2rem, 3vw, 2.5rem);
+  line-height: 1.3;
+  text-wrap: balance;
+}
+
+.introduction p {
+  max-width: 48ch;
+  margin: 1.25rem 0 0;
+  color: var(--color-muted);
+}
+
+@media (max-width: 1023px) {
+  .workspace {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+  }
+
+  .sidebar {
+    position: static;
+  }
+
+  .navigation {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1rem;
+  }
+
+  .learningNote {
+    display: none;
+  }
+}
+
+@media (max-width: 639px) {
+
+  .workspace {
+    margin-bottom: 1rem;
+    padding: 0 1rem 1rem;
+  }
+
+  .navigation {
+    gap: 0.25rem;
+  }
+
+  .navigation .navigationTitle {
+    width: 100%;
+    padding-block: 0.25rem;
+  }
+
+  .content {
+    padding: 1.5rem 1.125rem 0.5rem;
+    border-radius: var(--radius-medium);
+  }
+}

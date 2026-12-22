@@ -1,0 +1,100 @@
+.subject {
+  --subject-accent: var(--color-math);
+  padding-block: 2rem;
+  border-top: 1px solid var(--color-border);
+  scroll-margin-top: 2rem;
+}
+
+.subject[data-subject="comunicacion"] {
+  --subject-accent: var(--color-communication);
+}
+
+.heading {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.icon {
+  display: grid;
+  width: 3rem;
+  height: 3rem;
+  flex-shrink: 0;
+  place-items: center;
+  border-radius: 50%;
+  background: color-mix(
+    in srgb,
+    var(--subject-accent) 10%,
+    var(--color-surface)
+  );
+  color: var(--subject-accent);
+}
+
+.icon svg {
+  width: 2rem;
+  height: 2rem;
+  stroke: currentColor;
+  stroke-width: 1.75;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.title {
+  margin: 0;
+  font-size: 1.5rem;
+  line-height: 1.35;
+}
+
+.description {
+  max-width: 48ch;
+  margin: 0.5rem 0 0;
+  color: var(--color-muted);
+  font-size: 1rem;
+}
+
+.topics {
+  display: grid;
+  gap: 0.875rem;
+  margin: 1.5rem 0 0 4rem;
+  padding-inline-start: 1.5rem;
+  font-size: 1rem;
+}
+
+.topics li {
+  padding-inline-start: 0.5rem;
+}
+
+.topics li::marker {
+  color: var(--subject-accent);
+  font-weight: 700;
+}
+
+.topics a {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  color: var(--subject-accent);
+}
+
+.start {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  margin-top: 1.5rem;
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-small);
+  background: var(--subject-accent);
+  color: var(--color-on-accent);
+  font-size: 1rem;
+  text-decoration: none;
+}
+
+.start:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 639px) {
+  .topics {
+    margin-inline-start: 0.5rem;
+  }
+}

@@ -1,0 +1,49 @@
+.markdown {
+  max-width: var(--reading-width);
+}
+
+.markdown > :first-child {
+  margin-top: 0;
+}
+
+.markdown > :last-child {
+  margin-bottom: 0;
+}
+
+.markdown p {
+  margin-block: 1rem;
+}
+
+.markdown li + li {
+  margin-top: 0.625rem;
+}
+
+.markdown ul, .markdown ol {
+  padding-inline-start: 1.75rem;
+}
+
+.markdown a {
+  color: var(--lesson-accent, var(--color-math));
+}
+
+.markdown blockquote {
+  margin: 1.25rem 0;
+  padding: 0.75rem 1.25rem;
+  border-inline-start: 4px solid var(--lesson-accent, var(--color-math));
+  background: var(--color-canvas);
+}
+
+.markdown pre {
+  max-width: 100%;
+  overflow-x: auto;
+  padding: 1rem;
+  border-radius: var(--radius-small);
+  background: var(--color-canvas);
+  font-size: 0.875rem;
+  line-height: 1.75;
+}
+
+.markdown h3 {
+  margin-block: 1.5rem 0.75rem;
+  font-size: 1.25rem;
+}

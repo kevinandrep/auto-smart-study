@@ -1,0 +1,119 @@
+.card {
+  min-width: 0;
+  margin-top: 1.5rem;
+  padding: 1.5rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-medium);
+  background: var(--color-surface);
+  font-size: 1rem;
+}
+
+.title {
+  margin: 0 0 1rem;
+  font-size: 1.125rem;
+}
+
+.choices {
+  display: grid;
+  gap: 0.5rem;
+  min-width: 0;
+  margin: 1.25rem 0;
+  padding: 0;
+  border: 0;
+}
+
+.choices legend {
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+}
+
+.option {
+  display: flex;
+  min-height: 44px;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 0.5rem;
+  cursor: pointer;
+}
+
+.option input {
+  flex-shrink: 0;
+  width: 1.25rem;
+  height: 1.25rem;
+  margin-top: 0.25rem;
+  accent-color: var(--lesson-accent, var(--color-math));
+}
+
+.answerLabel {
+  display: block;
+  margin-block: 1.25rem 0.5rem;
+  font-weight: 700;
+}
+
+.answer {
+  display: block;
+  width: 100%;
+  min-height: 7rem;
+  padding: 0.75rem;
+  resize: vertical;
+  border: 1px solid var(--color-muted);
+  border-radius: var(--radius-small);
+  background: var(--color-canvas);
+  color: var(--color-text);
+}
+
+.help {
+  display: grid;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.help summary {
+  min-height: 44px;
+  padding: 0.5rem;
+  color: var(--lesson-accent, var(--color-math));
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.reveal {
+  padding: 1rem;
+  border-inline-start: 3px solid var(--lesson-accent, var(--color-math));
+  background: var(--color-canvas);
+}
+
+.compare {
+  margin-bottom: 0;
+  color: var(--color-muted);
+}
+
+.retry {
+  min-height: 44px;
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--color-muted);
+  border-radius: var(--radius-small);
+  background: var(--color-surface);
+  color: var(--color-text);
+  cursor: pointer;
+}
+
+.retry:hover {
+  background: var(--color-canvas);
+}
+
+.status {
+  margin-bottom: 0;
+  color: var(--color-muted);
+  font-size: 0.875rem;
+}
+
+.status:empty {
+  display: none;
+}
+
+@media (max-width: 639px) {
+  .card {
+    padding: 1rem;
+  }
+}
