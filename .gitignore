@@ -1,0 +1,38 @@
+# Dependencias y archivos generados.
+node_modules/
+.next/
+out/
+build/
+dist/
+coverage/
+.cache/
+*.tsbuildinfo
+next-env.d.ts
+
+# Variables locales. La plantilla sin secretos se puede versionar.
+.env
+.env.*
+!.env.example
+
+# Herramientas locales y credenciales.
+.vercel/
+.supabase/
+supabase/.temp/
+supabase/.branches/
+.aws/
+*.pem
+*.key
+
+# Registros, pruebas de navegador y archivos temporales.
+*.log
+playwright-report/
+test-results/
+*.tmp
+*.swp
+
+# Preferencias locales del editor y del sistema operativo.
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
